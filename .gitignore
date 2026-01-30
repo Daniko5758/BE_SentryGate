@@ -1,0 +1,64 @@
+# ------------------------------------------------
+# KEAMANAN & RAHASIA (WAJIB)
+# Jangan pernah hapus bagian ini!
+# ------------------------------------------------
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ------------------------------------------------
+# DEPENDENCIES (SAMPAH BERAT)
+# Biar Railway/Heroku install sendiri dari package.json
+# ------------------------------------------------
+node_modules/
+dist/
+build/
+coverage/
+
+# ------------------------------------------------
+# FILE SISTEM OPERASI (SAMPAH OS)
+# ------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ------------------------------------------------
+# EDITOR & IDE SETTINGS (PERSONAL)
+# ------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ------------------------------------------------
+# FILE UPLOAD & TESTING (SPECIFIC PROJECT)
+# Jangan upload file dummy hasil test ke repo
+# ------------------------------------------------
+uploads/
+temp/
+test_document.txt
+dummy_*.txt
+*.log
+
+# ------------------------------------------------
+# DATABASE (JAGA-JAGA)
+# Kalau kamu pake SQLite atau dump file
+# ------------------------------------------------
+*.sql
+*.sqlite
+*.db
+
+# ------------------------------------------------
+# ARSIP (BACKUP LAMA)
+# Folder contoh client lama yang tidak dipakai
+# ------------------------------------------------
+_reference_client/
